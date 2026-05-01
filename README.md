@@ -1,6 +1,5 @@
 # Compiler-Project
 
-This is a project about building a compiler        
 
 ## Getting Started
 
